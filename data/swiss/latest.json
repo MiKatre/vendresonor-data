@@ -2,13 +2,13 @@
   "schema_version": 1,
   "market": "CH",
   "currency": "CHF",
-  "generated_at": "2026-12-01T02:20:58.030397+00:00",
+  "generated_at": "2026-12-02T02:49:20.135509+00:00",
   "fx": {
     "base_currency": "EUR",
     "quote_currency": "CHF",
-    "chf_per_eur": "0.9153",
-    "date": "2026-11-30",
-    "observed_at": "2026-12-01T02:20:58.030397+00:00",
+    "chf_per_eur": "0.9193",
+    "date": "2026-12-01",
+    "observed_at": "2026-12-02T02:49:20.135509+00:00",
     "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "status": "ok",
     "documents": [
@@ -16,15 +16,15 @@
         "url": "https://www.ecb.europa.eu/robots.txt",
         "method": "GET",
         "http_status": 200,
-        "observed_at": "2026-12-01T02:21:15.333264+00:00",
+        "observed_at": "2026-12-02T02:49:39.522070+00:00",
         "sha256": "8e55738f64103300babd50db62b59ff5fd47fa7e51a497a7e2f13bf6669b6655"
       },
       {
         "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
         "method": "GET",
         "http_status": 200,
-        "observed_at": "2026-12-01T02:21:15.729857+00:00",
-        "sha256": "fa00568d6a0fbef1e3c09914448c242b9ac5caf0b0fd287922c6c71aa3fd93e4"
+        "observed_at": "2026-12-02T02:49:39.977040+00:00",
+        "sha256": "e7f7144a2d7528955c1d092ed855afa3422523aabd9022e91ad39d86fd0178b9"
       }
     ]
   },
@@ -37,12 +37,12 @@
       "channel": "agency_and_postal",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-01T02:20:59.235730+00:00",
+      "observed_at": "2026-12-02T02:49:21.158357+00:00",
       "rates": [
         {
           "purity_carats": 24,
           "purity_permille": 999.0,
-          "price_chf_per_gram": "95.21",
+          "price_chf_per_gram": "94.11",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -51,7 +51,7 @@
         {
           "purity_carats": 22,
           "purity_permille": 916.0,
-          "price_chf_per_gram": "85.23",
+          "price_chf_per_gram": "84.25",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -60,7 +60,7 @@
         {
           "purity_carats": 18,
           "purity_permille": 750.0,
-          "price_chf_per_gram": "67.79",
+          "price_chf_per_gram": "68.83",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -69,7 +69,7 @@
         {
           "purity_carats": 14,
           "purity_permille": 585.0,
-          "price_chf_per_gram": "54.43",
+          "price_chf_per_gram": "53.80",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -78,7 +78,7 @@
         {
           "purity_carats": 9,
           "purity_permille": 375.0,
-          "price_chf_per_gram": "33.16",
+          "price_chf_per_gram": "32.78",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -89,7 +89,7 @@
         {
           "purity_carats": 24,
           "purity_permille": 999.0,
-          "price_chf_per_gram": "95.21",
+          "price_chf_per_gram": "94.11",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -98,7 +98,7 @@
         {
           "purity_carats": 22,
           "purity_permille": 916.0,
-          "price_chf_per_gram": "85.23",
+          "price_chf_per_gram": "84.25",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -107,7 +107,7 @@
         {
           "purity_carats": 18,
           "purity_permille": 750.0,
-          "price_chf_per_gram": "67.79",
+          "price_chf_per_gram": "68.83",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -116,7 +116,7 @@
         {
           "purity_carats": 14,
           "purity_permille": 585.0,
-          "price_chf_per_gram": "54.43",
+          "price_chf_per_gram": "53.80",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -125,7 +125,7 @@
         {
           "purity_carats": 9,
           "purity_permille": 375.0,
-          "price_chf_per_gram": "33.16",
+          "price_chf_per_gram": "32.78",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -137,21 +137,21 @@
           "url": "https://swissgoldexchange.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:20:58.815972+00:00",
+          "observed_at": "2026-12-02T02:49:20.690681+00:00",
           "sha256": "f65b9b2f7ef964a414a2839c976ec960e2b118b7bb11514d2493d518d87bf7e6"
         },
         {
           "url": "https://swissgoldexchange.ch/fr/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:20:59.235730+00:00",
-          "sha256": "db5f98c5d63651437ebe970c330cfa285538273f29a8668dd9158ad78f038d6c"
+          "observed_at": "2026-12-02T02:49:21.158357+00:00",
+          "sha256": "052a30c000bd1d7cf5d59574b050f76605cb1b23dd92c961bb3866f4c39efeb2"
         },
         {
           "url": "https://swissgoldexchange.ch/bilder/marke-180.png",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:20:59.771485+00:00",
+          "observed_at": "2026-12-02T02:49:21.787894+00:00",
           "sha256": "5e2d1ddd42518d5c86a5d631d5d0eceebec4c0cd27c54f7df22cc4ac212a410c"
         }
       ],
@@ -173,9 +173,9 @@
       },
       "condition_summary": "Titre vérifié et pesée sur place. Envoi postal annoncé uniquement depuis la Suisse.",
       "warnings": [],
-      "source_updated_at": "2026-12-01T02:42:00+01:00",
+      "source_updated_at": "2026-12-02T02:38:00+01:00",
       "error": null,
-      "attempted_at": "2026-12-01T02:20:58.030397+00:00"
+      "attempted_at": "2026-12-02T02:49:20.135509+00:00"
     },
     {
       "buyer_id": "goldencash",
@@ -185,12 +185,12 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-01T02:21:02.957718+00:00",
+      "observed_at": "2026-12-02T02:49:24.993783+00:00",
       "rates": [
         {
           "purity_carats": 22,
           "purity_permille": 916,
-          "price_chf_per_gram": "80.39",
+          "price_chf_per_gram": "80.56",
           "min_weight_g": 10,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -202,7 +202,7 @@
         {
           "purity_carats": 18,
           "purity_permille": 750,
-          "price_chf_per_gram": "65.77",
+          "price_chf_per_gram": "65.91",
           "min_weight_g": 10,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -214,7 +214,7 @@
         {
           "purity_carats": 14,
           "purity_permille": 585,
-          "price_chf_per_gram": "49.99",
+          "price_chf_per_gram": "50.09",
           "min_weight_g": 10,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -226,7 +226,7 @@
         {
           "purity_carats": 9,
           "purity_permille": 375,
-          "price_chf_per_gram": "31.57",
+          "price_chf_per_gram": "31.64",
           "min_weight_g": 10,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -240,7 +240,7 @@
         {
           "purity_carats": 22,
           "purity_permille": 916,
-          "price_chf_per_gram": "80.39",
+          "price_chf_per_gram": "80.56",
           "min_weight_g": 10,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -252,7 +252,7 @@
         {
           "purity_carats": 18,
           "purity_permille": 750,
-          "price_chf_per_gram": "65.77",
+          "price_chf_per_gram": "65.91",
           "min_weight_g": 10,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -264,7 +264,7 @@
         {
           "purity_carats": 14,
           "purity_permille": 585,
-          "price_chf_per_gram": "49.99",
+          "price_chf_per_gram": "50.09",
           "min_weight_g": 10,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -276,7 +276,7 @@
         {
           "purity_carats": 9,
           "purity_permille": 375,
-          "price_chf_per_gram": "31.57",
+          "price_chf_per_gram": "31.64",
           "min_weight_g": 10,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -291,35 +291,35 @@
           "url": "https://www.goldencash.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:00.745323+00:00",
+          "observed_at": "2026-12-02T02:49:22.625106+00:00",
           "sha256": "80885b7dad7deec85677c2a3066986bdc0a275107ec4ce3d831ac2a2904c79d2"
         },
         {
           "url": "https://www.goldencash.ch/estimation/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:01.281905+00:00",
+          "observed_at": "2026-12-02T02:49:23.261196+00:00",
           "sha256": "90c90f2a4377f625a4392ba7b8ba5711d762368fbb6f603aa3904b6e371efd82"
         },
         {
           "url": "https://www.goldencash.ch/_astro/estimation.astro_astro_type_script_index_0_lang.DBU8b-U7.js",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:01.700944+00:00",
+          "observed_at": "2026-12-02T02:49:23.729481+00:00",
           "sha256": "1b9b41c173a8e236bf4289dbfbe33f3376579fb10f35235e4d604410936488b4"
         },
         {
           "url": "https://www.goldencash.ch/api/prices",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:02.957718+00:00",
-          "sha256": "b8257bcfd54e0f646eee3c23977a6bbbf5fb78d2577f41723ca5371e843aba7d"
+          "observed_at": "2026-12-02T02:49:24.993783+00:00",
+          "sha256": "faef42c2f8aeb64ac1fa8927124d2a79b090538dfc829ac0494db8133fa90f3a"
         },
         {
           "url": "https://www.goldencash.ch/apple-touch-icon.png",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:03.605049+00:00",
+          "observed_at": "2026-12-02T02:49:25.792267+00:00",
           "sha256": "bbc2a1eec557db99488bc040632d0ffd6fe401bc648ad8c526cd4defe602af52"
         }
       ],
@@ -343,9 +343,9 @@
       },
       "condition_summary": "Minimum 10 g. Virement uniquement. Démarche douanière pour les objets non achetés en Suisse.",
       "warnings": [],
-      "source_updated_at": "2026-12-01T03:21:02+01:00",
+      "source_updated_at": "2026-12-02T03:49:24+01:00",
       "error": null,
-      "attempted_at": "2026-12-01T02:20:58.030397+00:00"
+      "attempted_at": "2026-12-02T02:49:20.135509+00:00"
     },
     {
       "buyer_id": "bijouxor",
@@ -355,7 +355,7 @@
       "channel": "agency_and_postal",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-01T02:21:04.806816+00:00",
+      "observed_at": "2026-12-02T02:49:27.142925+00:00",
       "rates": [
         {
           "purity_carats": 22,
@@ -419,21 +419,21 @@
           "url": "https://www.bijouxor.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:04.385653+00:00",
+          "observed_at": "2026-12-02T02:49:26.672058+00:00",
           "sha256": "12596982da53ffa2b8040cf413a45d01b5a124ad9cbf710dfb84e6d4706a0353"
         },
         {
           "url": "https://www.bijouxor.ch/or-achat.htm",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:04.806816+00:00",
+          "observed_at": "2026-12-02T02:49:27.142925+00:00",
           "sha256": "27337e6ab51fe3a647787823d6c4ce5514f1a8de4e9324ac8832d4ef8ec8e9a1"
         },
         {
           "url": "https://www.bijouxor.ch/achat-or-bijoux.ico",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:05.228040+00:00",
+          "observed_at": "2026-12-02T02:49:27.612280+00:00",
           "sha256": "c162c1b23ec0741153b54e9a96d8345e51ed45b9b349b3c786b053949530fe84"
         }
       ],
@@ -455,7 +455,7 @@
       ],
       "source_updated_at": null,
       "error": null,
-      "attempted_at": "2026-12-01T02:20:58.030397+00:00"
+      "attempted_at": "2026-12-02T02:49:20.135509+00:00"
     },
     {
       "buyer_id": "geiger",
@@ -465,89 +465,89 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-01T02:21:07.424580+00:00",
+      "observed_at": "2026-12-02T02:49:30.121542+00:00",
       "rates": [
         {
           "purity_carats": 8,
           "purity_permille": 333.0,
-          "price_chf_per_gram": "28.90",
+          "price_chf_per_gram": "28.95",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "333 8 Karat"
           }
         },
         {
           "purity_carats": 9,
           "purity_permille": 375.0,
-          "price_chf_per_gram": "32.54",
+          "price_chf_per_gram": "32.61",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "375 9 Karat"
           }
         },
         {
           "purity_carats": 14,
           "purity_permille": 585.0,
-          "price_chf_per_gram": "50.77",
+          "price_chf_per_gram": "50.87",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "585 14 Karat"
           }
         },
         {
           "purity_carats": 18,
           "purity_permille": 750.0,
-          "price_chf_per_gram": "65.09",
+          "price_chf_per_gram": "65.21",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "750 18 Karat"
           }
         },
         {
           "purity_carats": 21.6,
           "purity_permille": 900.0,
-          "price_chf_per_gram": "78.10",
+          "price_chf_per_gram": "78.26",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "900"
           }
         },
         {
           "purity_carats": 22,
           "purity_permille": 916.0,
-          "price_chf_per_gram": "79.49",
+          "price_chf_per_gram": "79.65",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "916 22 Karat"
           }
         },
         {
           "purity_carats": 24,
           "purity_permille": 999.9,
-          "price_chf_per_gram": "86.77",
+          "price_chf_per_gram": "86.94",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "999,9 Schmelzgold"
           }
         }
@@ -556,84 +556,84 @@
         {
           "purity_carats": 8,
           "purity_permille": 333.0,
-          "price_chf_per_gram": "28.90",
+          "price_chf_per_gram": "28.95",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "333 8 Karat"
           }
         },
         {
           "purity_carats": 9,
           "purity_permille": 375.0,
-          "price_chf_per_gram": "32.54",
+          "price_chf_per_gram": "32.61",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "375 9 Karat"
           }
         },
         {
           "purity_carats": 14,
           "purity_permille": 585.0,
-          "price_chf_per_gram": "50.77",
+          "price_chf_per_gram": "50.87",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "585 14 Karat"
           }
         },
         {
           "purity_carats": 18,
           "purity_permille": 750.0,
-          "price_chf_per_gram": "65.09",
+          "price_chf_per_gram": "65.21",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "750 18 Karat"
           }
         },
         {
           "purity_carats": 21.6,
           "purity_permille": 900.0,
-          "price_chf_per_gram": "78.10",
+          "price_chf_per_gram": "78.26",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "900"
           }
         },
         {
           "purity_carats": 22,
           "purity_permille": 916.0,
-          "price_chf_per_gram": "79.49",
+          "price_chf_per_gram": "79.65",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "916 22 Karat"
           }
         },
         {
           "purity_carats": 24,
           "purity_permille": 999.9,
-          "price_chf_per_gram": "86.77",
+          "price_chf_per_gram": "86.94",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
           "source_fields": {
-            "pure_gold_buying_base_chf_per_gram": "86.78",
+            "pure_gold_buying_base_chf_per_gram": "86.95",
             "calculator_alloy": "999,9 Schmelzgold"
           }
         }
@@ -643,35 +643,35 @@
           "url": "https://www.geiger-edelmetalle.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:06.096386+00:00",
+          "observed_at": "2026-12-02T02:49:28.566268+00:00",
           "sha256": "36131989b8d67406d3ce4794259766c3dd427e6b861767a4db6dd9e77700bac2"
         },
         {
           "url": "https://www.geiger-edelmetalle.ch/Services/Altgoldankauf/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:06.908236+00:00",
-          "sha256": "53cfb8c91983d4760c682a2e726e0c47ba850f09cbf9051f7333a4722c77e964"
+          "observed_at": "2026-12-02T02:49:29.567912+00:00",
+          "sha256": "ad7d31fce0fb1fda12c1fcc7298f0f3f2c4234623e6d08026fe8b29bb0ab3162"
         },
         {
           "url": "https://www.geiger-edelmetalle.ch/store-api/product-export/SWPESMV3NU5XNUPSTGFOVVNHMW/altgoldankauf.csv",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:07.424580+00:00",
-          "sha256": "47b84db974b6b8da6b875abc467ebc6a03d8d6975e30ab3ac321f4c2c497806f"
+          "observed_at": "2026-12-02T02:49:30.121542+00:00",
+          "sha256": "6a23a6736b1685e323a934ea5bb83dd71413f044bd671081368b7fd4418ec0ec"
         },
         {
           "url": "https://media.geiger-edelmetalle.ch/robots.txt",
           "method": "GET",
           "http_status": 404,
-          "observed_at": "2026-12-01T02:21:08.118011+00:00",
+          "observed_at": "2026-12-02T02:49:30.963559+00:00",
           "sha256": "82e45382e7d625da9fd553fe7ffad1cc3723573f619e00b822f856bfa7919749"
         },
         {
           "url": "https://media.geiger-edelmetalle.ch/rt:fit/w:3000/h:0/g:sm/plain/local:///media/1d/21/13/1645792824/Icon_Website_256x256.png@webp",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:08.545261+00:00",
+          "observed_at": "2026-12-02T02:49:31.444470+00:00",
           "sha256": "779fb7948cad7ec5303c693c5929ede6e80e7211f071b2ad8e321c8f0c55ad56"
         }
       ],
@@ -708,7 +708,7 @@
       ],
       "source_updated_at": null,
       "error": null,
-      "attempted_at": "2026-12-01T02:20:58.030397+00:00"
+      "attempted_at": "2026-12-02T02:49:20.135509+00:00"
     },
     {
       "buyer_id": "hausgold",
@@ -718,12 +718,12 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-01T02:21:10.217885+00:00",
+      "observed_at": "2026-12-02T02:49:33.384281+00:00",
       "rates": [
         {
           "purity_carats": 24.0,
           "purity_permille": 999.9,
-          "price_chf_per_gram": "87.97",
+          "price_chf_per_gram": "87.36",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -732,7 +732,7 @@
         {
           "purity_carats": 22.0,
           "purity_permille": 916.0,
-          "price_chf_per_gram": "67.16",
+          "price_chf_per_gram": "66.69",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -741,7 +741,7 @@
         {
           "purity_carats": 21.6,
           "purity_permille": 900.0,
-          "price_chf_per_gram": "65.98",
+          "price_chf_per_gram": "65.53",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -750,7 +750,7 @@
         {
           "purity_carats": 21.0,
           "purity_permille": 875.0,
-          "price_chf_per_gram": "64.15",
+          "price_chf_per_gram": "63.71",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -759,7 +759,7 @@
         {
           "purity_carats": 18.0,
           "purity_permille": 750.0,
-          "price_chf_per_gram": "54.99",
+          "price_chf_per_gram": "54.61",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -768,7 +768,7 @@
         {
           "purity_carats": 14.0,
           "purity_permille": 585.0,
-          "price_chf_per_gram": "42.89",
+          "price_chf_per_gram": "42.59",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -777,7 +777,7 @@
         {
           "purity_carats": 9.0,
           "purity_permille": 375.0,
-          "price_chf_per_gram": "27.49",
+          "price_chf_per_gram": "27.30",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -788,7 +788,7 @@
         {
           "purity_carats": 24.0,
           "purity_permille": 999.9,
-          "price_chf_per_gram": "87.97",
+          "price_chf_per_gram": "87.36",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -797,7 +797,7 @@
         {
           "purity_carats": 22.0,
           "purity_permille": 916.0,
-          "price_chf_per_gram": "67.16",
+          "price_chf_per_gram": "66.69",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -806,7 +806,7 @@
         {
           "purity_carats": 21.6,
           "purity_permille": 900.0,
-          "price_chf_per_gram": "65.98",
+          "price_chf_per_gram": "65.53",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -815,7 +815,7 @@
         {
           "purity_carats": 21.0,
           "purity_permille": 875.0,
-          "price_chf_per_gram": "64.15",
+          "price_chf_per_gram": "63.71",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -824,7 +824,7 @@
         {
           "purity_carats": 18.0,
           "purity_permille": 750.0,
-          "price_chf_per_gram": "54.99",
+          "price_chf_per_gram": "54.61",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -833,7 +833,7 @@
         {
           "purity_carats": 14.0,
           "purity_permille": 585.0,
-          "price_chf_per_gram": "42.89",
+          "price_chf_per_gram": "42.59",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -842,7 +842,7 @@
         {
           "purity_carats": 9.0,
           "purity_permille": 375.0,
-          "price_chf_per_gram": "27.49",
+          "price_chf_per_gram": "27.30",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -854,25 +854,25 @@
           "url": "https://www.haus-des-goldes.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:09.436130+00:00",
+          "observed_at": "2026-12-02T02:49:32.516068+00:00",
           "sha256": "1338d0cf24985371f0c3bc7a9baa5155df49d69a8705de3c31271c1475194348"
         },
         {
           "url": "https://www.haus-des-goldes.ch/aktuelle-ankaufspreise/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:10.217885+00:00",
-          "sha256": "cb5ea9271ae406b71113fcea24004ecc742753edee98d90145fd4a5317c4f652"
+          "observed_at": "2026-12-02T02:49:33.384281+00:00",
+          "sha256": "5f9c2d9f6083cf12cf0489a37394f930cbd828dbbe785d9936fd9cd3f3fa4a50"
         },
         {
-          "url": "https://www.haus-des-goldes.ch/wp-content/uploads/2025/08/favicon-geschaeftslogo-unternehmen-name-300x300.webp.pagespeed.ce.AS1eUbnzkm.webp",
+          "url": "https://www.haus-des-goldes.ch/wp-content/uploads/2025/08/favicon-geschaeftslogo-unternehmen-name-300x300.webp",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:10.629735+00:00",
+          "observed_at": "2026-12-02T02:49:33.855175+00:00",
           "sha256": "abc32d08004fa4e6f8b055fc984a709b5c9b43c0233c5e4169677b694a1d6574"
         }
       ],
-      "icon_url": "https://www.haus-des-goldes.ch/wp-content/uploads/2025/08/favicon-geschaeftslogo-unternehmen-name-300x300.webp.pagespeed.ce.AS1eUbnzkm.webp",
+      "icon_url": "https://www.haus-des-goldes.ch/wp-content/uploads/2025/08/favicon-geschaeftslogo-unternehmen-name-300x300.webp",
       "conditions": [
         "Beim Goldankauf kommt es auf Vertrauen, Erfahrung und faire Preise an. Deshalb zeigen wir Ihnen transparent, wie der Verkauf bei uns abläuft.",
         "Unser Ankauf basiert auf dem tagesaktuellen Goldpreis. Ihre Edelmetalle werden von Fachleuten geprüft – und Sie erhalten ein Angebot, das überzeugt.",
@@ -891,7 +891,7 @@
       ],
       "source_updated_at": null,
       "error": null,
-      "attempted_at": "2026-12-01T02:20:58.030397+00:00"
+      "attempted_at": "2026-12-02T02:49:20.135509+00:00"
     },
     {
       "buyer_id": "orcash",
@@ -901,12 +901,12 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-01T02:21:12.186886+00:00",
+      "observed_at": "2026-12-02T02:49:35.748151+00:00",
       "rates": [
         {
           "purity_carats": 22.0,
           "purity_permille": 916,
-          "price_chf_per_gram": "81.23",
+          "price_chf_per_gram": "81.42",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -915,7 +915,7 @@
         {
           "purity_carats": 21.6,
           "purity_permille": 900,
-          "price_chf_per_gram": "79.81",
+          "price_chf_per_gram": "80.00",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -924,7 +924,7 @@
         {
           "purity_carats": 18.0,
           "purity_permille": 750,
-          "price_chf_per_gram": "66.87",
+          "price_chf_per_gram": "67.03",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -933,7 +933,7 @@
         {
           "purity_carats": 14.0,
           "purity_permille": 585,
-          "price_chf_per_gram": "51.42",
+          "price_chf_per_gram": "51.54",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -942,7 +942,7 @@
         {
           "purity_carats": 9.0,
           "purity_permille": 375,
-          "price_chf_per_gram": "32.89",
+          "price_chf_per_gram": "32.97",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -953,7 +953,7 @@
         {
           "purity_carats": 22.0,
           "purity_permille": 916,
-          "price_chf_per_gram": "81.23",
+          "price_chf_per_gram": "81.42",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -962,7 +962,7 @@
         {
           "purity_carats": 21.6,
           "purity_permille": 900,
-          "price_chf_per_gram": "79.81",
+          "price_chf_per_gram": "80.00",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -971,7 +971,7 @@
         {
           "purity_carats": 18.0,
           "purity_permille": 750,
-          "price_chf_per_gram": "66.87",
+          "price_chf_per_gram": "67.03",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -980,7 +980,7 @@
         {
           "purity_carats": 14.0,
           "purity_permille": 585,
-          "price_chf_per_gram": "51.42",
+          "price_chf_per_gram": "51.54",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -989,7 +989,7 @@
         {
           "purity_carats": 9.0,
           "purity_permille": 375,
-          "price_chf_per_gram": "32.89",
+          "price_chf_per_gram": "32.97",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -1001,21 +1001,21 @@
           "url": "https://www.orcash.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:11.403184+00:00",
+          "observed_at": "2026-12-02T02:49:34.750642+00:00",
           "sha256": "452c79baad65cdf250c3f2a9bbc1f25ca3f2580ed5af0dcf718bb213f7a1a997"
         },
         {
           "url": "https://www.orcash.ch/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:12.186886+00:00",
-          "sha256": "d108ea129a3c1f34efb6347b1968e079ffa9490a6ddf632d0f9b50fea7435c2a"
+          "observed_at": "2026-12-02T02:49:35.748151+00:00",
+          "sha256": "c6d62cbdc81405d11e4fe43fbb3ab238954eae800f2b6b8e06b187ac4c74a06e"
         },
         {
           "url": "https://www.orcash.ch/assets/remote/logo.jpg",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:12.875633+00:00",
+          "observed_at": "2026-12-02T02:49:36.616810+00:00",
           "sha256": "07b3956967033b34d88e4590ba7b075eb08491c80b049644330aa83e2e5ea494"
         }
       ],
@@ -1040,9 +1040,9 @@
       },
       "condition_summary": "Réservé aux personnes domiciliées en Suisse.",
       "warnings": [],
-      "source_updated_at": "2026-12-01T03:20:00+01:00",
+      "source_updated_at": "2026-12-02T03:49:00+01:00",
       "error": null,
-      "attempted_at": "2026-12-01T02:20:58.030397+00:00"
+      "attempted_at": "2026-12-02T02:49:20.135509+00:00"
     },
     {
       "buyer_id": "valorum",
@@ -1052,7 +1052,7 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "stale_source",
-      "observed_at": "2026-12-01T02:21:14.233999+00:00",
+      "observed_at": "2026-12-02T02:49:38.272307+00:00",
       "rates": [
         {
           "purity_carats": 24,
@@ -1170,21 +1170,21 @@
           "url": "https://www.valorum.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:13.774699+00:00",
+          "observed_at": "2026-12-02T02:49:37.782036+00:00",
           "sha256": "0d78a4dfccbe57d29ed04f8975b58c178a1b9d15256b69e8d24d1a25405b738a"
         },
         {
           "url": "https://www.valorum.ch/estimer-mon-or",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:14.233999+00:00",
-          "sha256": "ef7bbd623458acc6534b5b4aae915cd5cf2498accc79a927683ea14ffdc13938"
+          "observed_at": "2026-12-02T02:49:38.272307+00:00",
+          "sha256": "ca00bc04f9daaaddaa2c3a6b09d7819564ed2072771a8b9354d2623db56d8ace"
         },
         {
           "url": "https://www.valorum.ch/web/image/website/1/favicon?unique=0f70fae",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-01T02:21:14.665839+00:00",
+          "observed_at": "2026-12-02T02:49:38.756715+00:00",
           "sha256": "84d526a5e7e2b3578bb9e6c20538c96495d4e6145673894c6aa0cead67fb5ea4"
         }
       ],
@@ -1206,7 +1206,7 @@
       "warnings": [],
       "source_updated_at": "2026-09-30T11:21:26+02:00",
       "error": null,
-      "attempted_at": "2026-12-01T02:20:58.030397+00:00"
+      "attempted_at": "2026-12-02T02:49:20.135509+00:00"
     }
   ],
   "collection": {
