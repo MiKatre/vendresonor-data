@@ -2,13 +2,13 @@
   "schema_version": 1,
   "market": "CH",
   "currency": "CHF",
-  "generated_at": "2026-12-20T05:15:19.070382+00:00",
+  "generated_at": "2026-12-20T12:28:55.262828+00:00",
   "fx": {
     "base_currency": "EUR",
     "quote_currency": "CHF",
     "chf_per_eur": "0.9293",
     "date": "2026-12-18",
-    "observed_at": "2026-12-20T05:15:19.070382+00:00",
+    "observed_at": "2026-12-20T12:28:55.262828+00:00",
     "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "status": "ok",
     "documents": [
@@ -16,14 +16,14 @@
         "url": "https://www.ecb.europa.eu/robots.txt",
         "method": "GET",
         "http_status": 200,
-        "observed_at": "2026-12-20T05:15:38.659965+00:00",
+        "observed_at": "2026-12-20T12:29:13.673130+00:00",
         "sha256": "8e55738f64103300babd50db62b59ff5fd47fa7e51a497a7e2f13bf6669b6655"
       },
       {
         "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
         "method": "GET",
         "http_status": 200,
-        "observed_at": "2026-12-20T05:15:39.115290+00:00",
+        "observed_at": "2026-12-20T12:29:14.079248+00:00",
         "sha256": "d0f0786cd3e861428b276b4541f9c24523c286fbdf9ca9ccb7cd80f08f55c552"
       }
     ]
@@ -37,12 +37,12 @@
       "channel": "agency_and_postal",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-20T05:15:20.074632+00:00",
+      "observed_at": "2026-12-20T12:28:56.514941+00:00",
       "rates": [
         {
           "purity_carats": 24,
           "purity_permille": 999.0,
-          "price_chf_per_gram": "99.00",
+          "price_chf_per_gram": "99.01",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -51,7 +51,7 @@
         {
           "purity_carats": 22,
           "purity_permille": 916.0,
-          "price_chf_per_gram": "88.62",
+          "price_chf_per_gram": "87.97",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -69,7 +69,7 @@
         {
           "purity_carats": 14,
           "purity_permille": 585.0,
-          "price_chf_per_gram": "55.58",
+          "price_chf_per_gram": "55.59",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -89,7 +89,7 @@
         {
           "purity_carats": 24,
           "purity_permille": 999.0,
-          "price_chf_per_gram": "99.00",
+          "price_chf_per_gram": "99.01",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -98,7 +98,7 @@
         {
           "purity_carats": 22,
           "purity_permille": 916.0,
-          "price_chf_per_gram": "88.62",
+          "price_chf_per_gram": "87.97",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -116,7 +116,7 @@
         {
           "purity_carats": 14,
           "purity_permille": 585.0,
-          "price_chf_per_gram": "55.58",
+          "price_chf_per_gram": "55.59",
           "min_weight_g": 0,
           "quote_kind": "indicative",
           "product_kind": "gold_items",
@@ -137,21 +137,21 @@
           "url": "https://swissgoldexchange.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:19.605584+00:00",
+          "observed_at": "2026-12-20T12:28:56.085369+00:00",
           "sha256": "f65b9b2f7ef964a414a2839c976ec960e2b118b7bb11514d2493d518d87bf7e6"
         },
         {
           "url": "https://swissgoldexchange.ch/fr/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:20.074632+00:00",
-          "sha256": "4cce1eb3be398d7f11f60d514ee12533201053e9a177563bd9d078d5e63b3194"
+          "observed_at": "2026-12-20T12:28:56.514941+00:00",
+          "sha256": "3bdee971289f18044c8768d200baa824aa696a06cf38dcbf0142232c08bcd1e7"
         },
         {
           "url": "https://swissgoldexchange.ch/bilder/marke-180.png",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:20.704623+00:00",
+          "observed_at": "2026-12-20T12:28:57.068115+00:00",
           "sha256": "5e2d1ddd42518d5c86a5d631d5d0eceebec4c0cd27c54f7df22cc4ac212a410c"
         }
       ],
@@ -173,9 +173,9 @@
       },
       "condition_summary": "Titre vérifié et pesée sur place. Envoi postal annoncé uniquement depuis la Suisse.",
       "warnings": [],
-      "source_updated_at": "2026-12-20T05:33:00+01:00",
+      "source_updated_at": "2026-12-20T13:17:00+01:00",
       "error": null,
-      "attempted_at": "2026-12-20T05:15:19.070382+00:00"
+      "attempted_at": "2026-12-20T12:28:55.262828+00:00"
     },
     {
       "buyer_id": "goldencash",
@@ -185,7 +185,7 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-20T05:15:23.922244+00:00",
+      "observed_at": "2026-12-20T12:29:00.371532+00:00",
       "rates": [
         {
           "purity_carats": 22,
@@ -291,35 +291,35 @@
           "url": "https://www.goldencash.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:21.576220+00:00",
+          "observed_at": "2026-12-20T12:28:58.071419+00:00",
           "sha256": "80885b7dad7deec85677c2a3066986bdc0a275107ec4ce3d831ac2a2904c79d2"
         },
         {
           "url": "https://www.goldencash.ch/estimation/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:22.220379+00:00",
+          "observed_at": "2026-12-20T12:28:58.620287+00:00",
           "sha256": "d2620ffeafc8955e16e34427eb0b2123499be9f9aead93d93f8c971097a874b0"
         },
         {
           "url": "https://www.goldencash.ch/_astro/estimation.astro_astro_type_script_index_0_lang.DBU8b-U7.js",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:22.697544+00:00",
+          "observed_at": "2026-12-20T12:28:59.047223+00:00",
           "sha256": "1b9b41c173a8e236bf4289dbfbe33f3376579fb10f35235e4d604410936488b4"
         },
         {
           "url": "https://www.goldencash.ch/api/prices",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:23.922244+00:00",
-          "sha256": "81f7d90bb3aa23708274ee903729d1870b9bcad952adbcf252cecc43ac97f19e"
+          "observed_at": "2026-12-20T12:29:00.371532+00:00",
+          "sha256": "d13998e3e8ceb68582314ef0e0d642fef4af5e3811cdc122f60f5e134bf7f746"
         },
         {
           "url": "https://www.goldencash.ch/apple-touch-icon.png",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:24.734536+00:00",
+          "observed_at": "2026-12-20T12:29:01.040778+00:00",
           "sha256": "bbc2a1eec557db99488bc040632d0ffd6fe401bc648ad8c526cd4defe602af52"
         }
       ],
@@ -343,9 +343,9 @@
       },
       "condition_summary": "Minimum 10 g. Virement uniquement. Démarche douanière pour les objets non achetés en Suisse.",
       "warnings": [],
-      "source_updated_at": "2026-12-20T06:15:23+01:00",
+      "source_updated_at": "2026-12-20T13:29:00+01:00",
       "error": null,
-      "attempted_at": "2026-12-20T05:15:19.070382+00:00"
+      "attempted_at": "2026-12-20T12:28:55.262828+00:00"
     },
     {
       "buyer_id": "bijouxor",
@@ -459,20 +459,20 @@
         "message": "Published CHF buying price is zero; quote unavailable",
         "severity": "warning"
       },
-      "attempted_at": "2026-12-20T05:15:19.070382+00:00",
+      "attempted_at": "2026-12-20T12:28:55.262828+00:00",
       "attempt_documents": [
         {
           "url": "https://www.bijouxor.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:25.602866+00:00",
+          "observed_at": "2026-12-20T12:29:02.028245+00:00",
           "sha256": "12596982da53ffa2b8040cf413a45d01b5a124ad9cbf710dfb84e6d4706a0353"
         },
         {
           "url": "https://www.bijouxor.ch/or-achat.htm",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:26.077559+00:00",
+          "observed_at": "2026-12-20T12:29:02.454519+00:00",
           "sha256": "3fdcbf588c6c4932c5f663617f65800861ea4554d13ff5b3d5210f900fc98114"
         }
       ]
@@ -485,7 +485,7 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-20T05:15:28.529684+00:00",
+      "observed_at": "2026-12-20T12:29:04.610944+00:00",
       "rates": [
         {
           "purity_carats": 8,
@@ -663,28 +663,28 @@
           "url": "https://www.geiger-edelmetalle.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:27.013193+00:00",
+          "observed_at": "2026-12-20T12:29:03.259458+00:00",
           "sha256": "36131989b8d67406d3ce4794259766c3dd427e6b861767a4db6dd9e77700bac2"
         },
         {
           "url": "https://www.geiger-edelmetalle.ch/Services/Altgoldankauf/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:27.985751+00:00",
+          "observed_at": "2026-12-20T12:29:04.093646+00:00",
           "sha256": "1167745143db5476fd66b31ba5b962641db2cd7dc31993c1f3980f12d305af6f"
         },
         {
           "url": "https://www.geiger-edelmetalle.ch/store-api/product-export/SWPESMV3NU5XNUPSTGFOVVNHMW/altgoldankauf.csv",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:28.529684+00:00",
+          "observed_at": "2026-12-20T12:29:04.610944+00:00",
           "sha256": "1d399b5508ea4879d71516aed97af4d015e350f15ab5f30291d15a1f35d4e046"
         },
         {
           "url": "https://www.geiger-edelmetalle.ch/media/38/69/db/1675241719/GE-AG-Logo_cmyk_DARK.svg?ts=1675241719",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:30.342219+00:00",
+          "observed_at": "2026-12-20T12:29:06.295955+00:00",
           "sha256": "479844cb8b0fd6b98f4c8f714199f7bd64362c9d882d3e82ed1bd620c82e01b2"
         }
       ],
@@ -721,7 +721,7 @@
       ],
       "source_updated_at": null,
       "error": null,
-      "attempted_at": "2026-12-20T05:15:19.070382+00:00"
+      "attempted_at": "2026-12-20T12:28:55.262828+00:00"
     },
     {
       "buyer_id": "hausgold",
@@ -731,7 +731,7 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-20T05:15:32.543496+00:00",
+      "observed_at": "2026-12-20T12:29:08.155380+00:00",
       "rates": [
         {
           "purity_carats": 24.0,
@@ -867,21 +867,21 @@
           "url": "https://www.haus-des-goldes.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:31.488245+00:00",
+          "observed_at": "2026-12-20T12:29:07.322222+00:00",
           "sha256": "1338d0cf24985371f0c3bc7a9baa5155df49d69a8705de3c31271c1475194348"
         },
         {
           "url": "https://www.haus-des-goldes.ch/aktuelle-ankaufspreise/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:32.543496+00:00",
-          "sha256": "3bad062a4805216290a7d3c9ec1ee92ff80740a78dee819ff86d6b8381ac7f78"
+          "observed_at": "2026-12-20T12:29:08.155380+00:00",
+          "sha256": "d03d596b28c9bf723ef1c4568409658af32c97ebbdc413183065c9bdf4caccd8"
         },
         {
           "url": "https://www.haus-des-goldes.ch/wp-content/uploads/2025/08/favicon-geschaeftslogo-unternehmen-name-300x300.webp",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:33.027904+00:00",
+          "observed_at": "2026-12-20T12:29:08.576723+00:00",
           "sha256": "abc32d08004fa4e6f8b055fc984a709b5c9b43c0233c5e4169677b694a1d6574"
         }
       ],
@@ -904,7 +904,7 @@
       ],
       "source_updated_at": null,
       "error": null,
-      "attempted_at": "2026-12-20T05:15:19.070382+00:00"
+      "attempted_at": "2026-12-20T12:28:55.262828+00:00"
     },
     {
       "buyer_id": "orcash",
@@ -914,7 +914,7 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "ok",
-      "observed_at": "2026-12-20T05:15:34.903038+00:00",
+      "observed_at": "2026-12-20T12:29:10.254301+00:00",
       "rates": [
         {
           "purity_carats": 22.0,
@@ -1014,21 +1014,21 @@
           "url": "https://www.orcash.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:33.920698+00:00",
+          "observed_at": "2026-12-20T12:29:09.425011+00:00",
           "sha256": "452c79baad65cdf250c3f2a9bbc1f25ca3f2580ed5af0dcf718bb213f7a1a997"
         },
         {
           "url": "https://www.orcash.ch/",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:34.903038+00:00",
-          "sha256": "1152d6ed5398c5fc3d4c9ec9a092b98f6223dac1262eda1a6b9dcc908ca551a8"
+          "observed_at": "2026-12-20T12:29:10.254301+00:00",
+          "sha256": "6f044dc2865d1b5b629df38a09d8731629fbbd9779102b84644981b013284a75"
         },
         {
           "url": "https://www.orcash.ch/assets/remote/logo.jpg",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:35.752642+00:00",
+          "observed_at": "2026-12-20T12:29:10.950644+00:00",
           "sha256": "07b3956967033b34d88e4590ba7b075eb08491c80b049644330aa83e2e5ea494"
         }
       ],
@@ -1053,9 +1053,9 @@
       },
       "condition_summary": "Réservé aux personnes domiciliées en Suisse.",
       "warnings": [],
-      "source_updated_at": "2026-12-20T06:15:00+01:00",
+      "source_updated_at": "2026-12-20T13:29:00+01:00",
       "error": null,
-      "attempted_at": "2026-12-20T05:15:19.070382+00:00"
+      "attempted_at": "2026-12-20T12:28:55.262828+00:00"
     },
     {
       "buyer_id": "valorum",
@@ -1065,7 +1065,7 @@
       "channel": "agency",
       "currency": "CHF",
       "status": "stale_source",
-      "observed_at": "2026-12-20T05:15:37.406754+00:00",
+      "observed_at": "2026-12-20T12:29:12.460233+00:00",
       "rates": [
         {
           "purity_carats": 24,
@@ -1183,21 +1183,21 @@
           "url": "https://www.valorum.ch/robots.txt",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:36.916943+00:00",
+          "observed_at": "2026-12-20T12:29:12.012236+00:00",
           "sha256": "0d78a4dfccbe57d29ed04f8975b58c178a1b9d15256b69e8d24d1a25405b738a"
         },
         {
           "url": "https://www.valorum.ch/estimer-mon-or",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:37.406754+00:00",
-          "sha256": "a483da23e4847d9d9ca8fd0539d69d60eca983230a972d5812f85e79cf66d96d"
+          "observed_at": "2026-12-20T12:29:12.460233+00:00",
+          "sha256": "1e6e935b3afc5d2dbfd1786a2acded99e07cb071d507f20a6abeaef5b82a95b0"
         },
         {
           "url": "https://www.valorum.ch/web/image/website/1/favicon?unique=0f70fae",
           "method": "GET",
           "http_status": 200,
-          "observed_at": "2026-12-20T05:15:37.893846+00:00",
+          "observed_at": "2026-12-20T12:29:12.900618+00:00",
           "sha256": "84d526a5e7e2b3578bb9e6c20538c96495d4e6145673894c6aa0cead67fb5ea4"
         }
       ],
@@ -1219,7 +1219,7 @@
       "warnings": [],
       "source_updated_at": "2026-09-30T11:21:26+02:00",
       "error": null,
-      "attempted_at": "2026-12-20T05:15:19.070382+00:00"
+      "attempted_at": "2026-12-20T12:28:55.262828+00:00"
     }
   ],
   "collection": {
